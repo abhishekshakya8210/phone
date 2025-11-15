@@ -1,0 +1,33 @@
+import 'package:firebase_core/firebase_core.dart';
+import 'package:flipcard/crudfolder/clear.dart';
+import 'package:flipcard/crudfolder/crudread/readdata.dart';
+
+import 'package:flipcard/firebase_options.dart';
+import 'package:flipcard/login.dart';
+
+import 'package:flutter/material.dart';
+
+void main() async{
+WidgetsFlutterBinding.ensureInitialized();
+
+
+  await Firebase.initializeApp(
+    options: DefaultFirebaseOptions.currentPlatform,
+);
+  runApp(const MyApp());
+}
+
+class MyApp extends StatelessWidget {
+  const MyApp({super.key});
+  @override
+  Widget build(BuildContext context) {
+    return MaterialApp(
+      debugShowCheckedModeBanner:false ,
+      title: 'Flutter Demo',
+      home://ReadData()
+     Clear()
+      // SignUp(),
+    );
+  }
+}
+

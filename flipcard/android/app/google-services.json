@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1033594980528",
+    "project_id": "fir-cource-754dc",
+    "storage_bucket": "fir-cource-754dc.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1033594980528:android:540ea43ca4614571785375",
+        "android_client_info": {
+          "package_name": "com.example.flipcard"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAOWR0E7_hNGWeymJWnJXQ3B55u68R9Qgs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

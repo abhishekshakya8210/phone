@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "113663277202",
+    "project_id": "phoneconnection",
+    "storage_bucket": "phoneconnection.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:113663277202:android:6c35e3d03447b889f5ce4b",
+        "android_client_info": {
+          "package_name": "com.example.phone"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAyqxaOf5Gd7SHTJ4-ZMBAITSGJPrHtHJM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
